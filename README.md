@@ -1,6 +1,6 @@
-# insta-tech-vid
+# reelcraft
 
-`insta-tech-vid` is a command-line pipeline that generates 1080x1920 (9:16)
+`reelcraft` is a command-line pipeline that generates 1080x1920 (9:16)
 vertical tech Reels from GitHub repositories or system design topics. It
 combines structured script generation via Google Gemini, neural text-to-speech
 normalization via `edge-tts` and `ffmpeg`, and programmatic video rendering with
@@ -49,8 +49,8 @@ system.
 Create a virtual environment and install the Python dependencies:
 
 ```bash
-git clone https://github.com/ind4x/insta-tech-vid.git
-cd insta-tech-vid
+git clone https://github.com/ind4x/reelcraft.git
+cd reelcraft
 python -m venv .venv
 .venv/bin/pip install -r requirements.txt
 ```
